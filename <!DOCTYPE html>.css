@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS - Wikipedia Style</title>
+</head>
+<body>
+
+    <h1>Cascading Style Sheets (CSS)</h1>
+
+    <p>
+        CSS is a stylesheet language used to describe the presentation of a document written in HTML.
+        It controls layout, colors, fonts, and spacing of web pages.
+    </p>
+
+    <h2>Contents</h2>
+    <ul>
+        <li>Introduction</li>
+        <li>How CSS Works</li>
+        <li>Types of CSS</li>
+        <li>Features</li>
+    </ul>
+
+    <h2>Introduction</h2>
+    <p>
+        CSS is used to separate content from design, making websites easier to maintain and design consistently.
+    </p>
+
+    <h2>How CSS Works</h2>
+    <p>
+        CSS applies styles to HTML elements using selectors such as tags, classes, and IDs.
+    </p>
+
+    <h2>Types of CSS</h2>
+    <ul>
+        <li>Inline CSS</li>
+        <li>Internal CSS</li>
+        <li>External CSS</li>
+    </ul>
+
+    <h2>Features</h2>
+    <ul>
+        <li>Layout control (Flexbox, Grid)</li>
+        <li>Responsive design</li>
+        <li>Animations and transitions</li>
+    </ul>
+
+    <h2>References</h2>
+    <ul>
+        <li>MDN Web Docs</li>
+        <li>W3Schools CSS Guide</li>
+    </ul>
+
+</body>
+</html>
